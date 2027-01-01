@@ -1,9 +1,8 @@
-
 # TorSearch
 
 <p align="center">
   <a href="https://github.com/Eltotiz/TorSearch">
-    <img src="docs/images/TorSearch.png" alt="TorSearch" width="650">
+    <img src="docs/images/TorSearchBanner.png" alt="TorSearch" width="650">
   </a>
 </p>
 
@@ -18,7 +17,7 @@
     <img src="https://img.shields.io/badge/MAINTAINER-TOTIZDEV-0045BD?style=for-the-badge" alt="Maintainer">
   </a>
   <a href="https://github.com/Eltotiz/TorSearch">
-    <img src="https://img.shields.io/badge/VERSION-1.0-8A2BE2?style=for-the-badge" alt="Version">
+    <img src="https://img.shields.io/badge/VERSION-1.1-8A2BE2?style=for-the-badge" alt="Version">
   </a>
   <a href="https://github.com/Eltotiz/TorSearch">
     <img src="https://img.shields.io/badge/PLATFORM-Linux%20%7C%20Windows-333333?style=for-the-badge" alt="Platforms">
@@ -51,6 +50,12 @@ The application uses the Tor network to establish connections to onion services,
 
 <p align="center">
   <img src="docs/images/TorSearchMenu.png" alt="TorSearch Main Menu" width="750">
+</p>
+
+### Test Search
+
+<p align="center">
+  <img src="docs/images/TorSearchQuery.png" alt="TorSearch Search Results" width="750">
 </p>
 
 ---
@@ -126,12 +131,6 @@ cd TorSearch
 python3 main.py
 ```
 
-Alternatively:
-
-```bash
-python3 main.py
-```
-
 ---
 
 ## 🚀 Usage
@@ -181,5 +180,5 @@ For bug reports or feature requests, open an issue in the repository.
 <p align="center">
   <strong>Developed by TotizDev</strong>
   <br>
-  <sub>TorSearch — Version 1.0</sub>
+  <sub>TorSearch — Version 1.1</sub>
 </p>
