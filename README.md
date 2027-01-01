@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/Eltotiz/TorSearch">
-    <img src="docs/images/TorSearchBanner.png" alt="TorSearch" width="650">
+    <img src="docs/images/TorsearchBanner.png" alt="TorSearch" width="650">
   </a>
 </p>
 
